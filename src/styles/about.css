@@ -1,0 +1,36 @@
+.about {
+  padding: 120px 0;
+  background: #1f2524;
+}
+
+.about__container {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 0 8vw;
+}
+
+.about__kicker {
+  font-size: 12px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  opacity: 0.6;
+  margin-bottom: 16px;
+  color: rgba(255,255,255,0.75);
+}
+
+.about__title {
+  font-size: 42px;
+  font-weight: 500;
+  line-height: 1.2;
+  margin-bottom: 24px;
+  color: rgba(255,255,255,0.55);
+}
+
+.about__text {
+  font-size: 16px;
+  line-height: 1.7;
+  opacity: 0.75;
+  margin-bottom: 16px;
+  max-width: 750px;
+  color: rgba(255,255,255,0.55);
+}
